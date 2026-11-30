@@ -534,10 +534,6 @@ figcaption::before {
   margin-left: 8px;
 }
 
-code.hljs[class*="language-"]::before {
-  content: "" !important;
-}
-
 code {
   /* user-select: none; */
   border-radius: var(--roundness);
