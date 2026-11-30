@@ -1,22 +1,23 @@
 ---
 title: Je 1e Bot
 created: 2026-06-09 10:34:47 +0200
-last_modified: 2026-06-09 14:31:54 +0200
+last_modified: 2026-11-30 11:28:45 +0100
 ---
 
-# Folders
+# Stap 1: Robocode Folder Aanmaken
 
-**Robocode moet weten waar jouw robot staat opgeslagen.**
-Elke robot krijgt een **eigen map** in een hoofdmap.
+**Robocode moet weten waar jouw robot staat opgeslagen.**  
 
-1. Maak een hoofdmap met de naam `bots-naam`.
-2. Zet je robot in een eigen map binnen bots.
-3. Voeg dan de map bots toe bij de instellingen, zodat Robocode je robots kan vinden: open Robocode.  
-4. Ga bovenaan naar {% include ui.html ui='Config, Bot Root Directories, Add' %}  
-5. Kies de map bots die je hebt gemaakt.  
-6. Klik op `OK`.  
+1. Maak een hoofdmap met de naam{% include ui.html ui='Naam Robocode' %}  
+2. Voeg dan de map bots toe bij de instellingen, zodat Robocode je robots kan vinden:
+  1. Open Robocode.  
+  2. Ga bovenaan naar {% include ui.html ui='Config, Bot Root Directories, Add' %}  
+  3. Kies de map bots die je hebt gemaakt.  
+  4. Klik op {% include btn.html btn='Ok' %}.
 
-# Je Bot Instellen 
+# Stap 2: Je 1e bot
+
+**Elke bot krijgt een eigen map in de hoofdmap:{% include ui.html ui='Naam Robotcode' %}  
 
 **Je robot heeft informatie nodig, zoals een naam en versie.**
 
@@ -40,15 +41,13 @@ Plak deze code in het bestand:
 `name`, `version` en `authors` zijn verplicht.  
 Zonder deze gegevens werkt je robot niet.
 
-# Je Bot Programmeren
+## Je Bot Programmeren
 
 Maak een 2e bestand met de naam: `naam.py`
 
 {% include callout.html type='Belangrijk' content='
 De naam van het .py-bestand moet **hetzelfde** zijn als de map van je robot.
 ' %}
-
-## Base Code 
 
 Plak deze code in het bestand:
 
@@ -174,7 +173,7 @@ class MyFirstBot(Bot):
         # code hier ...
 ```
 
-# Je Bot Kleur geven
+## Je Bot Kleur geven
 
 **Je kan je robot een eigen look geven door kleuren in te stellen.**
 
@@ -196,3 +195,40 @@ class MyFirstBot(Bot):
 - `self.body_color`: kleur van het lichaam van je robot
 - `self.turret_color`: kleur van het kanon
 - `self.radar_color`: kleur van de radar
+
+# Stap 3: Je 1e gevecht 
+
+1. **Start** Robotcode en klik op{% include ui.html ui='Battle, Start Battle' %}
+2. Bij **Bot Directories (local only)** staan al je bots, om een bot mee te laten doen aan het gevecht selecteer je de bot en kies je{% include ui.html ui='Boot ->' %}
+
+## Errors 
+
+### Python 
+
+**Error:**
+
+```
+Python was not found; 
+run without arguments to install from the Microsoft Store, 
+or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+```
+
+**Oplossing:**
+
+1. Surf naar [https://www.python.org/](https://www.python.org/) en selecteer{% include ui.html ui='Downloads, All releases' %}  
+2. Zoek de meest recente release en klik op{% include ui.html ui='Downloads' %}  
+  ![python releases](images/python-releases.png){: .frame }  
+3. **Installeer** het gedownloade bestand
+
+### ModuleNotFound 
+
+**Error:**
+
+``` 
+Traceback (most recent call last):
+File "C:/Users/hanne.maes/Documents/Nextcloud/School/Lessen/Python/Robocode/Leerling Bots/BIGDRANDY/BIGDRANDY.py", line 1, in <module>
+from robocode_tank_royale.bot_api import Bot, Color
+ModuleNotFoundError: No module named 'robocode_tank_royale'
+```
+
+**Oplossing:**
