@@ -1,6 +1,6 @@
 ---
 title: Basisoptie I.T.
-last_modified: 2026-12-01 11:21:16 +0100
+last_modified: 2026-12-01 12:29:49 +0100
 created: Wed, sep 15, 2024  14:03:23 PM
 ---
 
@@ -26,9 +26,9 @@ CAD staat voor **Computer-Aided Design**.
 
 ## Micro:Bit 
 
-[Micro:Bit Blokken](MicroBit-Blokken)
+[Blokken](MicroBit-Blokken)
 
-[Micro:Bit Pyton](MicroBit-Python)
+[Python](MicroBit-Python)
 
 ## Games 
 
