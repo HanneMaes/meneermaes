@@ -1,6 +1,6 @@
 ---
 title: Basisoptie I.T.
-last_modified: 2026-09-14 20:26:30 +0200
+last_modified: 2026-12-01 11:21:16 +0100
 created: Wed, sep 15, 2024  14:03:23 PM
 ---
 
@@ -18,8 +18,18 @@ CAD staat voor **Computer-Aided Design**.
 
 # Programmeren
 
+## Python 
+
 [Python Development](https://hannemaes.notion.site/Python-Game-Development-f26abfaf2cdc4ff7967753b933cd206f?pvs=74)
 
 [Robocode](../robocode/index)
+
+## Micro:Bit 
+
+[Micro:Bit Blokken](MicroBit-Blokken)
+
+[Micro:Bit Pyton](MicroBit-Python)
+
+## Games 
 
 [The Wick Editor: Je eigen game studio](https://hannemaes.notion.site/Je-eigen-game-studio-eee33d9fece8454a8a38508222f723eb)
