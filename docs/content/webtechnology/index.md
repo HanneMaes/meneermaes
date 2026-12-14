@@ -1,6 +1,6 @@
 ---
 title: Webtechnology
-last_modified: 2026-11-18 11:56:59 +0100
+last_modified: 2026-12-14 11:07:37 +0100
 created: Wed, Mar 20, 2024  3:36:23 PM
 ---
 
@@ -185,5 +185,7 @@ created: Wed, Mar 20, 2024  3:36:23 PM
 ## Design 
 
 [Three.js](three-js)
+
+[Penpot](penpot) *(Figma alternatief)*
 
 [Pixel vs Vector](pixel-vs-vector)
